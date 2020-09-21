@@ -1,3 +1,20 @@
+### 2020.09.21 - First thoughts on restructuring the project
+
+I've briefly scanned over the previous report and see that they chose to re-implement the site in Django. This is an interesting choice and I will revisit this when I later read the paper in full.
+
+Due to my previous experience with it, and due to that site being static, my mind immediately goes to [Hugo](https://gohugo.io). Hugo is a static site generator which allows for reusable components, functions, unlimited content types and support for generating pages from json or similar. 
+
+As the number of different content types is relatively small, it wouldn't be too difficult to create an MVP implementation. In terms of integrating with the current dataset, there are a couple ways we could generate the site. We could have Hugo read from a JSON file that's generated from the backend, or we could have an intermediate stage that creates markdown files for all the articles and authors. This wouldn't be too complex as the markdown file would probably be very short like
+
+```toml
+date = "2012-04-06"
+description = "very complicated proof."
+tags = ["euler", "complicated"]
+title = "a euler proof"
+```
+
+A benefit of this approach is that we don't need to change the database, etc to Django.
+
 ### 2020.09.17 - Create Wiki
 
 ### 2020.09.16 - Create repo with basic structure
