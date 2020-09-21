@@ -1,4 +1,35 @@
-### 2020.09.21 - First thoughts on restructuring the project
+### 2020.09.21
+
+**22.38 - Initial Implementation**
+
+I thought I'd have a go at recreating the current website in Hugo and it's pretty succesful
+
+![image](https://user-images.githubusercontent.com/6676843/93824403-69644f00-fc31-11ea-920c-e9468e298405.png)
+
+Hugo is on the right and created from the directory structure of:
+
+/content/entries/Syntax_Independent_Logic.md
+```yaml
+---
+title: "Syntax-Independent Logic Infrastructure"
+date: 2020-09-16
+draft: false
+authors: ["Andrei Popescu", "Dmitriy Traytel"]
+---
+```
+/content/entries/Zeta_3_Irrational.md
+```yaml
+---
+title: "Zeta 3 Irrational"
+date: 2019-12-27
+draft: false
+authors: ["Manuel Eberl"]
+---
+```
+
+In all it took around 2.5 hours to get to this stage
+
+**18.35 - First thoughts on restructuring the project**
 
 I've briefly scanned over the previous report and see that they chose to re-implement the site in Django. This is an interesting choice and I will revisit this when I later read the paper in full.
 
