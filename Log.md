@@ -1,3 +1,25 @@
+### 2020.09.22 
+
+**0.56 - Creation of entry pages**
+
+Initial implementation with data in the form (abstract shortened):
+data/Syntax_Independent_Logic.json
+```json
+{
+    "Title": "Syntax-Independent Logic Infrastructure",
+    "Authors": "Andrei Popescu and Dmitriy Traytel",
+    "Submission date": "2020-09-16",
+    "Abstract": "We formalize a notion of ... Incompleteness Theorems.",
+    "BibTeX": "@article{Syntax_Independent_Logic-AFP,\n  author  = {Andrei Popescu and Dmitriy Traytel},\n  title   = {Syntax-Independent Logic Infrastructure},\n  journal = {Archive of Formal Proofs},\n  month   = sep,\n  year    = 2020,\n  note    = {\\url{http://isa-afp.org/entries/Syntax_Independent_Logic.html},\n            Formal proof development},\n  ISSN    = {2150-914x},\n}",
+    "License": "BSD License",
+    "Used by": "Goedel_Incompleteness, Robinson_Arithmetic"
+}
+```
+
+![image](https://user-images.githubusercontent.com/6676843/93832719-8d7d5b80-fc44-11ea-837a-547c1c0ab8ca.png)
+
+Will change to using the frontmatter instead, as I'm not sure what's going on with the ordering, and it's not worth splitting each pages data like this
+
 ### 2020.09.21
 
 **22.38 - Initial Implementation**
