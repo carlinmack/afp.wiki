@@ -23,6 +23,8 @@ The `data/` files have now been deprecated and the website is now generated from
 
 ![image](https://user-images.githubusercontent.com/6676843/93901315-67979b80-fcc4-11ea-89e9-e4ee1188be03.png)
 
+~30 mins
+
 **0.56 - Creation of entry pages**
 
 Initial implementation with data in the form (abstract shortened):
@@ -41,7 +43,9 @@ data/Syntax_Independent_Logic.json
 
 ![image](https://user-images.githubusercontent.com/6676843/93832719-8d7d5b80-fc44-11ea-837a-547c1c0ab8ca.png)
 
-Will change to using the frontmatter instead, as I'm not sure what's going on with the ordering, and it's not worth splitting each pages data like this
+Will change to using the frontmatter instead as it's not worth splitting each pages data like this
+
+~1 hour
 
 ### 2020.09.21
 
