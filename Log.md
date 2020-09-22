@@ -1,5 +1,27 @@
 ### 2020.09.22 
 
+**17.56 - Author Pages**
+
+From the data file 
+
+data/authors.json
+```json
+{
+    "Andrei Popescu": {
+        "website": "https://www.andreipopescu.uk/"
+    },
+    "Manuel Eberl": {
+        "website": "https://www21.in.tum.de/~eberlm"
+    },
+    "Dmitriy Traytel": {
+        "website": "https://traytel.bitbucket.io/"
+    }
+}
+```
+![image](https://user-images.githubusercontent.com/6676843/93913295-ded42c00-fcd2-11ea-84cd-d768d62c38b0.png)
+
+~1.25 hours
+
 **16.12 - Improvement of entry pages**
 
 The `data/` files have now been deprecated and the website is now generated from 
