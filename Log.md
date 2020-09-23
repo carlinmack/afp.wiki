@@ -1,6 +1,30 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
 ### 2020.09.23
+
+**17.45 - Other pages**
+
+Implemented other pages with markup such as 
+
+content/search.md
+```
+---
+title: Search the Archive
+---
+
+Use Google to search the archive. It will look in entry descriptions as well as in the Isabelle theories and PDF proof documents
+
+{{< search >}}
+
+Google may take some time to index new pages. Very new Submissions might be missed.
+```
+
+![image](https://user-images.githubusercontent.com/6676843/94043342-cb8c9380-fd9a-11ea-94c6-d6ee539c6929.png)
+
+The only pages not implemented from the menu are the index page and the statistics page. I think the index page will be fairly easy, but need to understand how the current mapping works. The statistics page will need a bit of thought but shouldn't be too difficult.
+
+40 mins
+
 **16.19 - Reviewing the current repository**
 
 I decided to checkout how the current generation works. I'm happy that the entries are stored in a toml file, this will be very easy to convert into json documents. It was surprising to see that the current solution is all hand made, this is a commendable achievement. Sadly, I don't think it's worth competing against a larger project like Hugo. In terms of the templates used, I think they are well developed and will be easy to convert into Hugo syntax.
