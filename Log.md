@@ -7,7 +7,7 @@ I decided to checkout how the current generation works. I'm happy that the entri
 
 *Why Hugo?*
 
-I hope I have demonstrated how powerful and quick Hugo is to work with. Additionally, it removes the need for time spent improving the mechanics of site generation and focus can be directed at improving the site itself.
+I hope I have demonstrated how powerful and quick Hugo is to work with. Additionally, it removes the need for time spent improving the mechanics of site generation and focus can be directed at improving the site itself. Finally, this implementation already has more features than the current site with author pages. It would be trivial to add dependency pages which show all the theorems which are dependant on a theorem.
 
 **0.10**
 
