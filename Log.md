@@ -1,5 +1,11 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
+### 2020.09.24 
+
+**0.28 - Reviewing last years paper**
+
+After reading last years paper, I better understand the current system. The implementation is ambitious and looks very nice. I wish that there was more detail, including reflection on what could be improved upon. I think it would be good to try recreate some aspects of this project, like the ability to edit the entries in the browser and the dependency graph.
+
 ### 2020.09.23
 
 **17.45 - Other pages**
