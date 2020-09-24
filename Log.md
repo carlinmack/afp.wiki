@@ -30,7 +30,7 @@ Finally, you can view the current version of the site at https:// beta.carlinmac
 What would I like to change if we choose this?
 
 * Make sure all the pages are valid by W3C standards. 
-   * We use a few invalid tags and attributes such as <font> and the name attribute on <a> tags. There are modern alternatives to these
+   * We use a few invalid tags and attributes such as `<font>` and the name attribute on `<a>` tags. There are modern alternatives to these
 * Change the entry pages to not be a key: value table
    * This format is very redundant and harder to parse than a standard layout.
 * Move away from a table based layout
@@ -210,7 +210,7 @@ In all it took around 2.5 hours to get to this stage
 
 I've briefly scanned over the previous report and see that they chose to re-implement the site in Django. This is an interesting choice and I will revisit this when I later read the paper in full.
 
-Due to my previous experience with it, and due to that site being static, my mind immediately goes to [Hugo](https://gohugo.io). Hugo is a static site generator which allows for reusable components, functions, unlimited content types and support for generating pages from json or similar. 
+Due to my previous experience with it, and due to that site being static, my mind immediately goes to [Hugo](https://gohugo.io). Hugo is a static site generator written in Go, a statically typed, compiled programming language from Google. It allows for reusable components, functions, unlimited content types and support for generating pages from markdown, json etc. 
 
 As the number of different content types is relatively small, it wouldn't be too difficult to create an MVP implementation. In terms of integrating with the current dataset, there are a couple ways we could generate the site. We could have Hugo read from a JSON file that's generated from the backend, or we could have an intermediate stage that creates markdown files for all the articles and authors. This wouldn't be too complex as the markdown file would probably be very short like
 
