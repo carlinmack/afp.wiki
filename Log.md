@@ -1,5 +1,11 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
+### 2020.09.25 
+
+**14:00 - Second meeting**
+
+Next steps are to make the current AFP feature complete with the current version.
+
 ### 2020.09.24 
 
 **10.21 - Status**
