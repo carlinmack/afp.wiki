@@ -2,6 +2,13 @@
 
 ### 2020.09.25 
 
+**17.23 - Importing all the entries**
+
+As standard TOML has triple quoted multiline strings, I did the following find and replaces:
+
+* `abstract =` -> `abstract = """`
+* `\n\n\[(\w)` -> `"""\n\n[$1`
+
 **14:00 - Second meeting**
 
 Next steps are to make the current AFP feature complete with the current version.
