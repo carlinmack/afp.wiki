@@ -2,16 +2,15 @@
 
 ### 2020.09.25 
 
-2020.09.25 22.12
+**22.12**
 
 Created the start of the statistics page, the topics index and authors index
 
 ![image](https://user-images.githubusercontent.com/6676843/94316469-654a7100-ff52-11ea-9a1b-ff66dc8b0087.png)
 
-
 ~ 1.25 hours
 
-**17.23 - Importing all the entries**
+**18.47 - Importing all the entries**
 
 After realising that the metadata file is not in fact TOML, but ini, I created a script to convert each entry to json, and output author's websites and contact info to data/authors.json. As it is a script, I can rerun when the repository updates. The new version is on the bottom.
 
