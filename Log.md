@@ -4,10 +4,15 @@
 
 **17.23 - Importing all the entries**
 
-As standard TOML has triple quoted multiline strings, I did the following find and replaces:
+After realising that the metadata file is not in fact TOML, but ini, I created a script to convert each entry to json, and output author's websites and contact info to data/authors.json. As it is a script, I can rerun when the repository updates. The new version is on the bottom.
 
-* `abstract =` -> `abstract = """`
-* `\n\n\[(\w)` -> `"""\n\n[$1`
+![image](https://user-images.githubusercontent.com/6676843/94299207-55706400-ff35-11ea-983d-0c7c94cce29c.png)
+
+The ordering is different, but I'm not sure how the AFP orders them. 
+
+Every author also has a listing of all their articles 
+
+![image](https://user-images.githubusercontent.com/6676843/94299347-8a7cb680-ff35-11ea-94fc-4be8dc7a431b.png)
 
 **14:00 - Second meeting**
 
