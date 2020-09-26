@@ -2,6 +2,8 @@
 
 ### 2020.09.26 
 
+**17.04**
+
 Finished the topics index. Manually turned the topics file into topics.json with find/replace `^(\s*)([\w \-]+)$` -> `$1"$2"` and colons and brackets where needed
 
 ![image](https://user-images.githubusercontent.com/6676843/94344835-105d3800-fff0-11ea-9f11-c7f27518d4a7.png)
