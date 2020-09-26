@@ -1,5 +1,15 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
+### 2020.09.26 
+
+**14.05**
+
+Re-added the license information and the previous releases. Need to reverse the order
+
+![image](https://user-images.githubusercontent.com/6676843/94341456-62de2a80-ffd7-11ea-8c01-f7ff5001c10d.png)
+
+~ 2 hours
+
 ### 2020.09.25 
 
 **22.12**
