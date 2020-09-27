@@ -5,11 +5,11 @@
 
 **21.38**
 
-Add used by
+Add used by and bibtex
 
-![image](https://user-images.githubusercontent.com/6676843/94375186-dcf9d680-00df-11eb-93cf-5898123e66ff.png)
+![image](https://user-images.githubusercontent.com/6676843/94375421-75448b00-00e1-11eb-9fe3-e1e2ced54969.png)
 
-20 mins
+30 mins
 
 **19.07**
 
