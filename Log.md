@@ -6,11 +6,11 @@
 
 **23.48**
 
-Fix dependancies and add most used dependancy statistics 
+Fix dependencies and add most used dependency statistics 
 
 ![image](https://user-images.githubusercontent.com/6676843/94377773-06236280-00f2-11eb-9e25-e980f84c3d94.png)
 
-~1 hour
+~2 hours
 
 **21.38**
 
