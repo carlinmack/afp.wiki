@@ -1,7 +1,16 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
+2020.09.27 23.48
 
 ### 2020.09.27 
+
+**23.48**
+
+Fix dependancies and add most used dependancy statistics 
+
+![image](https://user-images.githubusercontent.com/6676843/94377773-06236280-00f2-11eb-9e25-e980f84c3d94.png)
+
+~1 hour
 
 **21.38**
 
