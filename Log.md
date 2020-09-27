@@ -3,6 +3,14 @@
 
 ### 2020.09.27 
 
+**21.38**
+
+Add used by
+
+![image](https://user-images.githubusercontent.com/6676843/94375186-dcf9d680-00df-11eb-93cf-5898123e66ff.png)
+
+20 mins
+
 **19.07**
 
 Added the dependencies for all entries. Only need to do the bibtex then they'll be done
