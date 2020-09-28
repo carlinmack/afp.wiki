@@ -1,6 +1,14 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
-2020.09.27 23.48
+### 2020.09.28 
+
+**15.27**
+
+add first chart
+
+![image](https://user-images.githubusercontent.com/6676843/94445238-36f8ab80-0175-11eb-8ac1-b792409a2fb8.png)
+
+2 hours
 
 ### 2020.09.27 
 
