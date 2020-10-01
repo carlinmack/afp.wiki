@@ -1,6 +1,12 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
-2020.09.30 
+### 2020.10.01 
+
+**19.34**
+
+Spent the past two days integrating the hugo project into the current `afp-devel/` project so that the site can be generated with `./admin/sitegen`. I've done this and the site takes 2 minutes to generate.
+
+### 2020.09.30 
 
 **0.07**
 
