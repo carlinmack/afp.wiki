@@ -1,1 +1,2 @@
-Welcome to the afp wiki!
+# [Log](Log)
+# [Todo List](Todo)
