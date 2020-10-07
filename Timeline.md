@@ -1,7 +1,7 @@
 ### 21/09/2020 - Initial implementation
 ### 28/09/2020 - Feature completion
 ### 05/10/2020 - Writing survey for users
-### 12/10/2020 - Writing background chapter and processing results of survey
+### 12/10/2020 - Writing background chapter, presentation and processing results of survey
 ### 19/10/2020 - Planning next steps
 ### 26/10/2020 - 
 
@@ -24,7 +24,7 @@ Communication with current devs about project ?
 ### 08/02/2021
 ### 15/02/2021
 ### 22/02/2021
-### 01/03/2021
+### 01/03/2021 - Honours Project Day
 ### 08/03/2021
 ### 15/03/2021
 ### 22/03/2021
