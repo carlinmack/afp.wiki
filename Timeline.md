@@ -10,7 +10,7 @@ Communication with current devs about project ?
 ### 02/11/2020
 ### 09/11/2020
 ### 16/11/2020
-### 23/11/2020
+### 23/11/2020 - draft background chapter for supervisor feedback
 ### 30/11/2020
 ### 07/12/2020
 ### 14/12/2020
@@ -18,7 +18,7 @@ Communication with current devs about project ?
 ### 28/12/2020
 ### 04/01/2021
 ### 11/01/2021
-### 18/01/2021
+### 18/01/2021 - Practice project presentations
 ### 25/01/2021
 ### 01/02/2021
 ### 08/02/2021
