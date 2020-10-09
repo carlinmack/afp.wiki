@@ -1,8 +1,8 @@
 # Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
 
-[Week 1](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
-[Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
-[Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
+* [Week 1](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
+* [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
+* [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
 ### 2020.10.09 
 
