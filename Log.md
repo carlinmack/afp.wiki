@@ -1,8 +1,8 @@
-# Entries are in reverse chronological order, please [start here](#20200318---pitch-for-being-able-to-work-on-the-project)
+## Entries are in reverse chronological order
 
-* [Week 1](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
-* [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
-* [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
+### [Week 1](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
+### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
+### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
 ### 2020.10.09 
 
@@ -17,6 +17,8 @@ In the meeting today we discussed the survey that I have written over the past w
 * This survey can take longer, while the isabelle mailing list survey can be shorter and less demanding
 * Use an online tool like Google forms to collect responses.
 * Making browsing theories more IDE like with jumping to definitions and other functionalities would be a good end goal to strive towards
+* Displaying a linked, outline view of the proof would be very helpful
+* Could display the proof like arxiv-vanity.com rather than just a PDF
 
 ### 2020.10.03
 
