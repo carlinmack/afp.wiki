@@ -4,6 +4,21 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.10.23
+
+In the meeting today we reviewed the draft paper I submitted and the results of the survey. It was decided for next week I will:
+
+* write up a summary of the survey results — potentially suitable for the paper
+* make small changes to the paper that were discussed in the meeting
+* start working on the first feature/highest priority from the first survey
+* start drafting the survey and email to the wider Isabelle mailing list
+
+So that for next weeks meeting we can assess and discuss:
+
+* the draft paper at this point for the Form
+* the work done so far for the next feature
+* the survey for the Isabelle mailing list
+
 ### 2020.10.09 
 
 **17.47**
