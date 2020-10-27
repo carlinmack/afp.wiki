@@ -24,6 +24,18 @@
 - [ ] Move away from a table based layout
     * Depending on the users of the project, I would like to move to a div based layout that is styled with CSS grid where necessary.
 
+# Search 
+- [ ] Add pagination to search results
+- [ ] Have the query pick up the URL attribute
+- [ ] Have topics hyperlink to the rest of the topic
+- [ ] investigate how to tackle diacritics, would be nice to have a hugo solution
+- [ ] improve design, take ques from other search interfaces (also remove gap between input and button)
+- [ ] have link near pagination to do a google search with the query
+- [ ] somehow have integration (link) to the FindFacts
+- [ ] maybe have a thing to be like "Do you want to go to this author/topic?" if it matches
+- [ ] think about how this search would work on the header bar -> show just titles? only 5 then see more?
+- [ ] maybe have a direct download entry/copy entry name button
+
 # Design
 - [ ] Conduct a user survey to understand needs
     - [ ] Structured survey with space for comments
