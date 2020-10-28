@@ -34,7 +34,7 @@
 - [ ] somehow have integration (link) to the FindFacts
 - [ ] maybe have a thing to be like "Do you want to go to this author/topic?" if it matches
 - [ ] think about how this search would work on the header bar -> show just titles? only 5 then see more?
-- [ ] maybe have a direct download entry/copy entry name button
+- [x] maybe have a direct download entry/copy entry name button
 
 # Design
 - [ ] Conduct a user survey to understand needs
