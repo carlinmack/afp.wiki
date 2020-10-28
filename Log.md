@@ -4,7 +4,14 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
-2020.10.26
+### 2020.10.28
+
+Added download button
+
+![image](https://user-images.githubusercontent.com/6676843/97466742-d1394400-1919-11eb-8b2c-613a4ef61ebe.png)
+
+
+### 2020.10.26
 
 Over the past two days I implemented a basic search into the AFP. It actually only took 30 mins to find and drop suitable code in where it needed to be, however, the results were lack-lustre as I wanted it to be reactive. The current version of the search finds fuzzy matches in the title and abstract of each post, with a higher weighting for matches in the title. It reacts as you type and I've used mark.js to highlight the exact matches. 
 
