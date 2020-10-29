@@ -25,11 +25,11 @@
     * Depending on the users of the project, I would like to move to a div based layout that is styled with CSS grid where necessary.
 
 # Search 
-- [ ] Add pagination to search results
-- [ ] Have the query pick up the URL attribute
+- [x] Add pagination to search results
+- [x] Have the query pick up the URL attribute
 - [ ] Have topics hyperlink to the rest of the topic
 - [ ] investigate how to tackle diacritics, would be nice to have a hugo solution
-- [ ] improve design, take ques from other search interfaces (also remove gap between input and button)
+- [ ] improve design, take cues from other search interfaces (also remove gap between input and button)
 - [ ] have link near pagination to do a google search with the query
 - [ ] somehow have integration (link) to the FindFacts
 - [ ] maybe have a thing to be like "Do you want to go to this author/topic?" if it matches
