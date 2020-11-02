@@ -4,6 +4,17 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.02
+
+In Fridays meeting we reviewed the current state of my paper and discussed the search which I implemented. With regards to the former, we agreed that I should make comparison to other archives like: Arxiv, Github repos, Wikis etc. Also I should be aware for the paper in general to defend every decision I make with the project.
+
+With regards to my search, we discussed how the accuracy of the search should be tuned a bit to return more accurate results, reducing false positives. Additionally, I should try stemming and tokenisation to improve search results.
+
+This week I will focus on:
+* Creation of a survey for the wider AFP mailing list
+* Improving the search to be more helpful to the target audience
+* Adding more sections to the background of my report about other archives.
+
 ### 2020.10.28
 
 Added download button
