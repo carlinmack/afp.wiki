@@ -4,6 +4,20 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.03
+
+In the meeting we discussed how the new search for the AFP should prioritise exact matches and that stemming and other search techniques should be explored. I investigated how to do this with fuse.js and discovered that this library was relatively niche compared to other frameworks. Consequently, I spent a couple hours evaluating the different JavaScript search frameworks and summarised the results in the following table.
+
+![image](https://user-images.githubusercontent.com/6676843/98048486-c55aef80-1dfb-11eb-9bb9-00c1f04ac90d.png)
+
+I weighted each feature and created the linear combination for each framework shown at the bottom. Subsequently, I chose FlexSearch.js to be the search framework I used.
+
+After a couple hours, I switched frameworks and was immediately rewarded with support for searching for diacritics.
+
+![image](https://user-images.githubusercontent.com/6676843/98048322-6f864780-1dfb-11eb-88f9-49aa229f4362.png)
+
+~5 hours total
+
 ### 2020.11.02
 
 In Fridays meeting we reviewed the current state of my paper and discussed the search which I implemented. With regards to the former, we agreed that I should make comparison to other archives like: Arxiv, Github repos, Wikis etc. Also I should be aware for the paper in general to defend every decision I make with the project.
