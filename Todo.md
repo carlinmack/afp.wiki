@@ -28,13 +28,16 @@
 - [x] Add pagination to search results
 - [x] Have the query pick up the URL attribute
 - [ ] Have topics hyperlink to the rest of the topic
-- [ ] investigate how to tackle diacritics, would be nice to have a hugo solution
+- [x] investigate how to tackle diacritics, would be nice to have a hugo solution
 - [ ] improve design, take cues from other search interfaces (also remove gap between input and button)
 - [ ] have link near pagination to do a google search with the query
 - [ ] somehow have integration (link) to the FindFacts
 - [ ] maybe have a thing to be like "Do you want to go to this author/topic?" if it matches
 - [ ] think about how this search would work on the header bar -> show just titles? only 5 then see more?
 - [x] maybe have a direct download entry/copy entry name button
+- [ ] fix rendering of math
+- [ ] autocomplete?
+- [ ] add indices for topics and authors
 
 # Design
 - [ ] Conduct a user survey to understand needs
