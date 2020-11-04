@@ -4,6 +4,14 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.04
+
+Add search for topics and authors
+
+![image](https://user-images.githubusercontent.com/6676843/98115249-861cb500-1e74-11eb-9414-be66f7e0db7f.png)
+
+3 hours
+
 ### 2020.11.03
 
 In the meeting we discussed how the new search for the AFP should prioritise exact matches and that stemming and other search techniques should be explored. I investigated how to do this with fuse.js and discovered that this library was relatively niche compared to other frameworks. Consequently, I spent a couple hours evaluating the different JavaScript search frameworks and summarised the results in the following table.
