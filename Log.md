@@ -4,6 +4,30 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.12
+
+Added FindFacts search and autocomplete 
+
+![image](https://user-images.githubusercontent.com/6676843/98980498-a8ed4000-24ea-11eb-98a4-6b22e7dc0897.png)
+
+This represents a substantial amount of work. At first I thought that autocompletion could be provided by my search library however I misunderstood the feature — the 'suggest' feature actually continues to suggest items until it reaches the limit of relevancy. After this I was kinda stumped, I knew that I could do search that could return autocomplete suggestions, but I was kinda stumped about what I would be searching over, how could I get a phrase list. I knew that there wasn't such a thing provided in the project and I knew that I couldn't generate it myself. I archived this task and moved onto FindFacts integration. 
+
+I created a very small proof of concept to get the data and how I would like it to be displayed. I then worked towards implementing it, however I kept getting CORS errors. I persisted and got the code working via the command line with deno, however I couldn't get it to work in the browser. I looked into the CORS errors and discovered that there was in fact no way to do this due to the server configuration. This was very sad and I thought that I wouldn't really have much to show for my work this week. I sent an email to the FindFacts maintainer and didn't expect much to happen. This was because the only choices for server config are block all requests, allow requests from one website, or allow requests from all websites.
+
+As I wanted something to show for my work I decided to create a little mock up of what I would've liked to present:
+
+![image](https://user-images.githubusercontent.com/6676843/98981537-13eb4680-24ec-11eb-8f93-6eaa06ecf01e.png)
+
+After this I was googling around to see if I could get key phrases from documents and finally stumbled upon "keyword extraction". There's a lot of development in this field and I settled on Rapid Automatic Keyword Extraction as it fit the requirements I had (get unique and key phrases from individual documents). After some searching, trial and error I used https://github.com/zelandiya/RAKE-tutorial as it seemed the most mature and easy to use implementation. At first the results were really lacklustre, even after tuning the parameters and cleaning the input documents. This was because my original tactic was to get the top three 1 to 2 word phrases and add them to a set, then output it. I realised that there were a lot of keywords that only appeared in one document which would give bad search results. I then changed my algorithm to output the top 10 keywords, and then create the final set by outputting keywords that appear more than once (i.e. keywords that are in the top 10 for more than 1 document). This produces good results and requires no manual topic generation. 
+
+After this I imported the topics list into a search index and used that to create my autocomplete list.
+
+During the implementation of the autocomplete I received an email that the FindFacts API was now open for cross site access, and so I could implement the FindFacts integration. I still want to add the ability to view the code blocks in the AFP search, but I think this implementation is good enough to share as it is now.
+
+I'm not sure how much time I spent on all of the above, maybe ~20 hours
+
+And a link to the search https://beta.carlinmack.com/search
+
 ### 2020.11.04
 
 Add search for topics and authors
