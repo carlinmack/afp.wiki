@@ -3,13 +3,10 @@
 ### 05/10/2020 - Writing survey for users
 ### 12/10/2020 - Writing background chapter, presentation and processing results of survey
 ### 19/10/2020 - Planning next steps
-### 26/10/2020 - 
-
-Communication with current devs about project ?
-
-### 02/11/2020
-### 09/11/2020
-### 16/11/2020
+### 26/10/2020 - First 'sprint' - Implement search 
+### 02/11/2020 - Reimplement search with flexsearch.js
+### 09/11/2020 - FindFacts and autocomplete
+### 16/11/2020 - Second 'sprint' - browse theories
 ### 23/11/2020 - draft background chapter for supervisor feedback
 ### 30/11/2020
 ### 07/12/2020
