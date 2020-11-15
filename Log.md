@@ -4,6 +4,14 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.15 
+
+In Fridays meeting I explained what I had achieved in the previous week and answered questions they had. We decided that the next focus should be on improving the Browse Theories interface. We also discussed how it would be good to allow users of the Modelling Lab to use the new search and give us some basic feedback on it. Additionally, I should send a reminder email on Thursday to the mailing lab to thank those that have responded and remind others to fill it out. Finally, I should prepare a summary of the survey results for eventual release to the maintainers of the AFP, and my paper.
+
+For the record we also talked about:
+ * how related entries could be found by using common dependencies, keywords and topics. 
+ * a Great search would also return results from the Isabelle standard library, which provides no good browsing experience. This sounds like a very interesting project, but would benefit greatly from more advanced filtering for which logic the user is using.
+
 ### 2020.11.12
 
 Added FindFacts search and autocomplete 
