@@ -31,23 +31,23 @@
 - [x] maybe have a thing to be like "Do you want to go to this author/topic?" if it matches
 - [x] maybe have a direct download entry/copy entry name button
 - [x] add indices for topics and authors
+- [x] somehow have integration (link) to the FindFacts
+- [x] autocomplete?
 - [ ] Have topics hyperlink to the rest of the topic
 - [ ] improve design, take cues from other search interfaces (also remove gap between input and button)
 - [ ] have link near pagination to do a google search with the query
-- [ ] somehow have integration (link) to the FindFacts
 - [ ] think about how this search would work on the header bar -> show just titles? only 5 then see more?
 - [ ] fix rendering of math
-- [ ] autocomplete?
 
 # Design
-- [ ] Conduct a user survey to understand needs
-    - [ ] Structured survey with space for comments
-    - [ ] Follow on interview with select participants 
+- [x Conduct a user survey to understand needs
+    - [x] Structured survey with space for comments
+    - [ ] ~~Follow on interview with select participants~~
 - [ ] Change the entry pages to not be a key: value table
     * This format is very redundant and harder to parse than a standard layout.
 
 # Software Engineering
-- [ ] Add a search widget that isn't google
+- [x] Add a search widget that isn't google
     - [ ] add it to the side bar
     * This is not something I'm too familiar with, but as there are only 560 articles it could probably be done on the client side.
 - [ ] Wikidata integration
