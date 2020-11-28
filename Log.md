@@ -4,6 +4,24 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.21
+
+**HTML SideKick Output**
+
+As I mentioned in the previous email, I managed to find where the pages are created and where the SideKick parsing happens. I subsequently messaged the developer Isabelle mailing list as I thought this wouldn’t be relevant to Isabelle users. Makarius replied and said that I should post to the users mailing list instead. I then sent an email to  users mailing list and received a thorough response. In short, Makarius showed me how to get the input for the “isabelle-context” parser which is useful and generalisable to the other parsers.
+
+Unfortunately due to the delays in waiting for replies, and a test I had this week which was worth 25% of my grade, I didn’t manage to apply this knowledge and produce something which I can show you.
+
+**AFP Search Survey**
+
+I accidentally forgot to schedule the email to send on Friday morning, and sent it in the afternoon instead. I think this maybe affected how many people saw and answered the survey as it’s only received one response. I’ll further remind people on Monday if responses stay low.
+
+**Next Steps**
+
+I want to continue working towards the SideKick output. Specifically I want to see if I can access the same objects and import the parsing class where the HTML is generated. If I can do both of these steps, which seems likely, the actual creation of the SideKick in HTML shouldn’t be too difficult.
+
+I will send a reminder to the Isabelle user mailing list about the survey this week. Please let me know if L. Paulson, Makarius, etc get in touch about seeing the results, I haven’t yet created a report but could do that this week.
+
 ### 2020.11.15 
 
 In Fridays meeting I explained what I had achieved in the previous week and answered questions they had. We decided that the next focus should be on improving the Browse Theories interface. We also discussed how it would be good to allow users of the Modelling Lab to use the new search and give us some basic feedback on it. Additionally, I should send a reminder email on Thursday to the mailing lab to thank those that have responded and remind others to fill it out. Finally, I should prepare a summary of the survey results for eventual release to the maintainers of the AFP, and my paper.
