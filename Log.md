@@ -4,6 +4,17 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.11.28
+
+On Fridays meeting, I explained that I continued to struggle with making changes to the HTML generation. At the start of the week, I spent some time becoming familiar with the syntax of ML and Scala. I then tried to make changes to code, but it was very difficult as I wasn't sure where or how the code was called.
+
+So that I didn't have another week with little progress, I implemented the related entries feature. This feature is a python script which first creates lists of all the entries that share a topic, a dependency, and a keyword in the abstract. Then all the keywords that have more than 10 entries are discarded. Then a dictionary is created which stores a bijective map between related entries with their score. The score is calculated as such: each entry gets 0.5 points for a shared topic, 1 point for a shared keyword and 1.5 points for a shared dependency. Related entries with a score less than 2.5 are discarded and then finally the top three scores are chosen to be the related entries for that item. From my naive perspective this produces fairly similar related entries, but I'm not happy with my reliance on "magic numbers" as this makes it harder to justify. James suggested using TF/IDF to find keywords that are more unique and would hopefully provide more robust related entries.
+
+For the rest of the meeting, James helped me go through the codebase and understand how the webpages are built. This was very helpful, and I now have a strong foundation for making progress on this.
+
+Finally, I did forget to send a reminder about the survey, I have scheduled an email to send early Monday morning as a last-day-to-respond reminder. Hopefully, the urgency will make up for my forgetfulness.
+
+
 ### 2020.11.21
 
 **HTML SideKick Output**
