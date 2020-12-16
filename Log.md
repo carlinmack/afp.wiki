@@ -34,6 +34,17 @@ In terms of evaluation, it is quite difficult to comparatively evaluate two inte
 
 Finally, I completed a couple more pages of my report, and I think I might have more content than Jaydn's paper from last year :)
 
+### 2020.12.04
+
+I made the graphic that I sent previously to help evaluate the related entries, but I have yet to try the TF/IDF to enhance the clusters. Feedback still appreciated:)
+
+I added a couple more sections to my report and summarised the findings of the second survey. This can be seen on the Overleaf
+https://www.overleaf.com/1392719762ksshxvfsvwvp in sections 2.4 Archives, 2.4.1 Github Repository, 3.1.3 Second Survey Design and 3.1.4 Results
+
+I prepared for my second marker call which went very well and he was impressed by the progress I have made so far. He hadn’t expected me to have already written so much of my report.
+ 
+In terms of next steps, I want to do the work I was meant to do this week, next week, when I have less concurrent deadlines. By next Friday, I should have an idea of what the next focus should be for over Christmas.
+ 
 ### 2020.11.28
 
 On Fridays meeting, I explained that I continued to struggle with making changes to the HTML generation. At the start of the week, I spent some time becoming familiar with the syntax of ML and Scala. I then tried to make changes to code, but it was very difficult as I wasn't sure where or how the code was called.
