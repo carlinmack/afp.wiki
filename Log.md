@@ -4,6 +4,36 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2020.12.16 
+
+At the start of the meeting I was reminded about the Search Survey, which I will send out individually today and hopefully have responses by Friday.
+
+James has made progress with the yXML, but it is not as useful as hoped. James will look into the VS Code data and see if that is of any use.
+
+I mentioned that I have cleaned up the CSS and HTML so that I have stronger foundations for the redesign. I could contribute the nice and valid CSS to the main repository, but this would probably be more hassle than it's worth.
+
+I discussed the paper prototypes I have created and Jacques suggested I continue and create a walkthrough of the final prototypes for my report. We agreed that I will start implementation of the result of the prototyping in the new year.
+
+I mentioned that I had not yet done anything with the results of the survey and asked whether I should create a graphical summary. After some discussion we decided to create a summary paper of the survey and the results, which we’ll publish on ArXiv in the new year.
+
+### 2020.12.11
+
+In the meeting, we started off by reviewing the survey to the Isabelle mailing list. Around 10 more people completed the survey before the deadline which was good.
+
+We then spoke about my work on TF-IDF. I expressed that I preferred the results of the RAKE algorithm. Jacques suggested allowing the user to view more related entries if they choose to, and I think this is a good solution.
+
+I briefly mentioned the figure I created of the current related entries, and I hope to include this in the report to demonstrate some of the example clusters.
+
+After Jacques left the call, me and James discussed the difficulties in making changes to the codebase. James informed me that he was making some progress using the Isabelle dump tool and hopefully the result of his work will be useful for me in the future.
+
+The survey demonstrates that SideKick and adding links to definitions are features in high demand. Unfortunately, it is very difficult to make progress on these features as documentation is scarce, and the generation itself is done in a foreign (functional) way. Hopefully, the survey can provide an impetus for the developers themselves to bring these features to reality — or at least communication about how difficult this would be.
+
+I felt the issue that I could get the most progress on over the Christmas break would be the redesign. It will be beneficial for my report if I create some paper prototypes and get feedback on them, and I will try to contact Imogen, James, etc for their thoughts on these.
+
+In terms of evaluation, it is quite difficult to comparatively evaluate two interfaces. I am hoping to leverage the survey I have already created for some of the evaluation, but it would be good to think about other methods.
+
+Finally, I completed a couple more pages of my report, and I think I might have more content than Jaydn's paper from last year :)
+
 ### 2020.11.28
 
 On Fridays meeting, I explained that I continued to struggle with making changes to the HTML generation. At the start of the week, I spent some time becoming familiar with the syntax of ML and Scala. I then tried to make changes to code, but it was very difficult as I wasn't sure where or how the code was called.
