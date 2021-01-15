@@ -4,6 +4,26 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.01.15
+
+In the meeting, I first updated them on what I had done over the winter break. I introduced the paper prototypes I had made and explained how I iterated upon them until I was happy. After doing this, I used Figma to create an interactive prototype and asked for feedback. James commented I should integrate the Browse Theories interface and I subsequently made the prototypes for this.
+
+When I was happy with the prototype, I started implementing the new design piece by piece. I started in a similar order to the prototyping, and made screenshots after each step. After updating every feature of the design, including pop-ups, I created a public repository on GitHub to use their GitHub Pages feature to host the thousands of pages which make up the AFP. 
+
+During the live testing of the website I realised some design faults that I wasn't aware of. For example, the search box seems to be styled differently in Safari, and I did not account for larger page widths and made the design too responsive. I received other feedback on tweaks I could make, but it was overall well received. 
+
+We then spoke about the next steps of the interface, namely:
+	- Integrating with browse theories to some extent
+	- Searching locally within an entry
+	- Autogeneration of the site when the upstream AFP repository is updated
+	- Progressing on sidekick
+
+We also discussed the AFP evaluation paper. The main feedback was to make use of the figures produced by Microsoft Forms, but keep the longform write up for the report.
+
+Finally, I will give a presentation on the 29th of my project for the second marker.
+
+On a different topic, I brought up that I may switch to the MInf and wanted to ensure that I could extend the project adequately. Jaques expressed that there was lots of space for development and a Masters was definitely possible. 
+
 ### 2020.12.16 
 
 At the start of the meeting I was reminded about the Search Survey, which I will send out individually today and hopefully have responses by Friday.
