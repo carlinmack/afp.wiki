@@ -4,6 +4,16 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.01.22
+
+In the meeting today I first introduced the work I had done on the Browse Theories interface. Jacques provided feedback that the minimal scrollbars on Mac OS create a confusing webpage as it is unclear initially how the page can scroll. This is a natural effect of the iframes and not being able to resize the height dynamically. For this reason, the main next step is to stop relying on the iframes by directly using the content of the pages. There are a couple of options and they are a bit messy, but still possible.
+
+I then inquired about the entry search which was discussed in the week prior. This search wouldn't really provide much on top of the Ctrl+F browser feature, so emphasis will now be placed on replicating some features of SideKick.
+
+In the previous week I had added screenshots of the Microsoft Forms to the evaluation paper, and the next step is to provide commentary and analysis to these.
+
+Finally, I have a presentation next Friday on this project and I will send the slideshow by Wednesday
+
 ### 2021.01.15
 
 In the meeting, I first updated them on what I had done over the winter break. I introduced the paper prototypes I had made and explained how I iterated upon them until I was happy. After doing this, I used Figma to create an interactive prototype and asked for feedback. James commented I should integrate the Browse Theories interface and I subsequently made the prototypes for this.
