@@ -45,7 +45,7 @@ theory Independence
 However after looking at Sidekick on a number of theorems, there is no universal layering. I would either need to parse the file myself 😬 or use the SideKick output 😬 or parse the Isabelle dump for every theory 😬. All options are pretty intensive. I'm going to focus on my presentation and the various reports while I consider the options. 
 
 <a id="01-25-1">[1]</a> 
-I get the list of theories from the index page ([example](https://www.isa-afp.org/browser_info/current/AFP/Syntax_Independent_Logic/index.html)) as they are not listed in alphabetical order, they are listed in sequence of their dependence — I mean that the each theory is not dependent on any that follow, however they may be dependant on previous theory.
+I get the list of theories from the index page ([example](https://www.isa-afp.org/browser_info/current/AFP/Syntax_Independent_Logic/index.html)) as they are not listed in alphabetical order, they are listed in sequence of their dependence — I mean that each theory is listed in such an order that it is not dependent on any that follow, but may be dependant on any previous.
 
 This means that the order of the theories are currently different on the entry page versus the theory page, but I think this is potentially good? Requires discussion though, it's easy enough to fix.
 
