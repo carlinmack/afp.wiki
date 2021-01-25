@@ -4,6 +4,51 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.01.25 
+
+My first task I set for myself over the weekend was to eliminate the iframes. As the HTML pages for the theories are not stored in the repository, I could either have Isabelle generate the HTML locally or download each theory. I chose to download each page as I didn't want to add a requirement for Isabelle. Similarly I considered using node js to handle the page downloading and manipulation as it has the best support for manipulating the DOM, however I didn't want to add a requirement for it. 
+
+In the end I created a python script which, for every session directory in `thys/`, gets the list of theories[[1]](#01-25-1). For each theory, it gets the HTML for the theory and returns the body of the page in a <div id="<theory name>". These are then concatenated together and written to a file in a static content directory. There was a problem with one file that created a recursion error in the library I was using due to extreme nesting, I wrote to [isabelle-dev mailing list](https://mailmanbroy.informatik.tu-muenchen.de/pipermail/isabelle-dev/2021-January/017364.html) about this page, no reply yet. 
+
+This script by default only generates files for new entries and is fast. However, running the script in full takes around 40 minutes so is very costly. I think most of the time is spent parsing the really huge pages which I don't think is entirely necessary as the manipulations could be done with regex's instead. However, the current method is much more robust than regexs.
+
+When the theory pages are rendered by Hugo, it checks for the existence of a static file and then includes the contents on the page.
+
+When I rendered the pages there was a problem though. It turns out that Hugo has a limit on the file size of the included content of 1MB. This is extremely low and was worrying. I made a comment on the [Hugo forum](https://discourse.gohugo.io/t/error-calling-readfile-file-is-too-big/25460/7?u=carlin) and tried to figure out what a solution could be. To get the pages to at least load, I deleted all the HTML files > 1MB (227 files, the largest is JinjaThreads at 22MB) and adjusted the page template to display the iframes if the static file isn't found. I was thinking about two solutions:
+
+* Instead of having Hugo render the pages, I could render the full page with python and have Hugo display the static file. The problem here is that I would have to manually update the other parts of the page, which is what Hugo is supposed to do.
+* Split the concatenated theories into theory files and include them individually. This is *fine* but it would mean that thousands of HTML files would be generated and would just be very messy. Finally this doesn't help for entries like JinjaThreads which only has one theory.
+
+Fortunately, neither of these options are necessary as the contributors conveniently removed the file size restriction the day before — I just need to wait for the next Hugo release (should be quite soon).
+
+I then refactored my python code to make it DRYer. 
+
+My next step is do the sidekick-esque feature. I felt that this may be quite easy as I thought the theories would look like this:
+
+```
+theory Independence
+    theorem Closure
+        proof inner
+            lemma commutative-inner
+            lemma ...
+        
+        proof outer
+            lemma ...
+            lemma ...
+    
+    theorem ....
+        proof ...
+            lemma ...
+    ...
+```
+
+However after looking at Sidekick on a number of theorems, there is no universal layering. I would either need to parse the file myself 😬 or use the SideKick output 😬 or parse the Isabelle dump for every theory 😬. All options are pretty intensive. I'm going to focus on my presentation and the various reports while I consider the options. 
+
+<a id="01-25-1">[1]</a> 
+I get the list of theories from the index page ([example](https://www.isa-afp.org/browser_info/current/AFP/Syntax_Independent_Logic/index.html)) as they are not listed in alphabetical order, they are listed in sequence of their dependence — I mean that the each theory is not dependent on any that follow, however they may be dependant on previous theory.
+
+This means that the order of the theories are currently different on the entry page versus the theory page, but I think this is potentially good? Requires discussion though, it's easy enough to fix.
+
 ### 2021.01.22
 
 In the meeting today I first introduced the work I had done on the Browse Theories interface. Jacques provided feedback that the minimal scrollbars on Mac OS create a confusing webpage as it is unclear initially how the page can scroll. This is a natural effect of the iframes and not being able to resize the height dynamically. For this reason, the main next step is to stop relying on the iframes by directly using the content of the pages. There are a couple of options and they are a bit messy, but still possible.
