@@ -4,6 +4,18 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.02.11
+
+On Friday's (5 Feb) meeting, I didn't have much news to report on the project itself, but I mainly worked on the write up of the project and the evaluation paper. I wrote two sections in the report, suitability for production and design philosophy
+
+My next steps for this week was to implement site auto-generation and polish the evaluation paper. Jacques asked which section I will work on next, which is hardest, however I don't have qualms about any of the sections except for the ones I can't write. 
+
+Since the meeting, I have successfully implemented auto-generation and it updates daily at 4pm if the metadata/metadata file has been changed since. It works well and very quickly, the longest step is simply downloading the thys/ directory. This is also nice as I can easily make human documentation for how to generate the site for humans from this
+
+![image](https://user-images.githubusercontent.com/6676843/107641531-bdec8300-6c41-11eb-9c56-6a2dfe27f62e.png)
+
+I have also created a final draft of the eval paper and sent it for review
+
 ### 2021.01.25 
 
 My first task I set for myself over the weekend was to eliminate the iframes. As the HTML pages for the theories are not stored in the repository, I could either have Isabelle generate the HTML locally or download each theory. I chose to download each page as I didn't want to add a requirement for Isabelle. Similarly I considered using node js to handle the page downloading and manipulation as it has the best support for manipulating the DOM, however I didn't want to add a requirement for it. 
