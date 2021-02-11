@@ -10,7 +10,7 @@ On Friday's (5 Feb) meeting, I didn't have much news to report on the project it
 
 My next steps for this week was to implement site auto-generation and polish the evaluation paper. Jacques asked which section I will work on next, which is hardest, however I don't have qualms about any of the sections except for the ones I can't write. 
 
-Since the meeting, I have successfully implemented auto-generation and it updates daily at 4pm if the metadata/metadata file has been changed since. It works well and very quickly, the longest step is simply downloading the thys/ directory. This is also nice as I can easily make human documentation for how to generate the site for humans from this
+Since the meeting, I have successfully implemented auto-generation and it updates daily at 4pm if the metadata/metadata file has been changed since. It works well and very quickly, the longest step is simply downloading the thys/ directory. This is also nice as I can easily make human documentation for how to generate the site from this
 
 ![image](https://user-images.githubusercontent.com/6676843/107641531-bdec8300-6c41-11eb-9c56-6a2dfe27f62e.png)
 
