@@ -4,6 +4,18 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.02.12
+
+In the meeting, I started by summarising my progress, namely finishing a full draft of my evaluation paper and implementing site generation. The latter captured the most interest and I explained how it worked. The main feedback here was that it was good, however it would be beneficial to parameterise or generalise it so that it was easy to self-host it. I think that there may be limitations with the platform that it is implemented on, GitHub Actions, but I will look into it.
+
+The evaluation draft will be reviewed by Jacques and James for next week when it should hopefully be in a place to publish after requisite formatting.
+
+The next step for the following week is to continue writing, which implies completing the evaluation steps which I have previously skipped — accessibility and performance (Google Lighthouse). I also mentioned my intentions to do a more involved in person evaluation which will give rich, qualitative data for my write up. This was encouraged by Jacques, and I will draft a script etc over the reading week. 
+
+Finally, Jacques signalled that he would still like to see SideKick implemented at some level. I discussed my difficulties with this, but we came to a manageable compromise of listing all the lemmas in a collapsible list. I think this will be non-trivial, but worthy, endeavour which will improve the utility of the new AFP.
+
+We agreed to skip the meeting next week, however I will write and send a summary email of my progress. 
+
 ### 2021.02.11
 
 On Friday's (5 Feb) meeting, I didn't have much news to report on the project itself, but I mainly worked on the write up of the project and the evaluation paper. I wrote two sections in the report, suitability for production and design philosophy
