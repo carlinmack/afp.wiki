@@ -4,6 +4,31 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.02.19
+
+Hello,
+
+In the previous week I have achieved several things:
+
+* Wrote a thousand more words in my report, bringing it to 7,000 words over 30 pages. I’m not sure yet which section is most complete/ready for review, but can get a chapter or two ready for evaluation if you would like.
+
+* I made the improvements which James requested in his feedback on my AFP Eval paper. Jacques it would be great if you could also provide feedback 👍
+
+* It wasn’t something I had planned to do, but the search interface felt very incomplete so I did a paper prototype iteration which resulted in this. I haven’t implemented it, but will do so before the evaluation
+    *  ![image](https://user-images.githubusercontent.com/6676843/108508151-5d84c380-7289-11eb-9db9-eb98e10dc03e.png)
+
+* Started the script for the in-person evaluation https://uoe-my.sharepoint.com/:w:/g/personal/s1724780_ed_ac_uk/EVXsEy-VpZVDkEtRvnYo4VQBLLYzl1jEeOsKGVJcWesAGg?e=9xSUkH It requires work still, but the rought idea is:
+    * Perform six tasks while thinking aloud. 1. Get them familiar with the changes 2. See how users naturally choose to perform tasks and how they react
+    * Answer 10-20 multiple choice questions, some from the original survey and some new
+    * Answer 5-10 long answer questions
+    * I’ll take short notes during the evaluation, but will record the sessions so that I can capture quotes. 
+
+* I didn’t make progress on SideKick, but I will make a start after the script is finished.
+
+Thanks, will see you in the lab meeting, Carlin MacKenzie
+
+
+
 ### 2021.02.12
 
 In the meeting, I started by summarising my progress, namely finishing a full draft of my evaluation paper and implementing site generation. The latter captured the most interest and I explained how it worked. The main feedback here was that it was good, however it would be beneficial to parameterise or generalise it so that it was easy to self-host it. I think that there may be limitations with the platform that it is implemented on, GitHub Actions, but I will look into it.
