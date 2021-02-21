@@ -10,6 +10,7 @@ Implemented the new search
 
 ![image](https://user-images.githubusercontent.com/6676843/108632789-b9dd1400-743e-11eb-928e-1a79f19cc7b6.png)
 
+I currently can't update the live site as I'm waiting for this PR to be merged https://github.com/Homebrew/homebrew-core/pull/71523. If it doesn't get merged I can revert the changes that depend on the latest version of Hugo.
 
 ### 2021.02.19
 
