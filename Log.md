@@ -4,6 +4,13 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.02.21
+
+Implemented the new search
+
+![image](https://user-images.githubusercontent.com/6676843/108632789-b9dd1400-743e-11eb-928e-1a79f19cc7b6.png)
+
+
 ### 2021.02.19
 
 Hello,
