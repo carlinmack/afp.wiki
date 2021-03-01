@@ -4,6 +4,19 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.02.28
+
+In the meeting on Friday we first discussed the AFP evaluation paper. I accepted Jacques' changes but I was confused about the large reordering that he suggested. After a discussion we finally realised that the problem was that not all of the results are surfaced as figures in the results section. After, we agreed that they should be shown in full, and all the analysis commentary should be merged. Hopefully, we can all agree it is in a publishable state by this Friday. 
+
+Afterwards, I reported my new improvements to the AFP in regards to the statistics page, which I fixed, and the search results, which I redesigned. The result is an incremental, but necessary, improvement. 
+
+We then spoke briefly about the script. I outlined the tasks I had planned (5 think-aloud tasks, 6 multi-choice questions and 2 long answer questions) and the rough length of time it would take (30-45 mins). I'm planning to record them so that I can rewatch and get quotes from them later. I would like to start reaching out to participants next weeks and organising time slots for the week after.
+
+I have also continued writing and we will discuss redrafts etc in the coming weeks.
+
+Finally, Jacques prompted me about the SideKick and I promised to keep exploring options to get this working. 
+
+
 ### 2021.02.21
 
 Redesigned the search page
