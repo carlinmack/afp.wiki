@@ -4,6 +4,26 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.03.07
+
+In the meeting on Friday, I reported on my progress for the previous week. The largest part of my work was on the evaluation paper in which I did the following:
+
+* Inserted the answers for the long-answer questions and any other questions which I left out.
+* I swapped the percentages in the figures for raw numbers as they are easier to compare
+* I added two paragraphs to the analysis, discussing the demographics and how significant the population is
+
+Jacques volunteered James to fix up the formatting of the figures to get it more ready for publication.
+
+I also did a large re-read and redraft of my paper as I was unsatisfied with it, and I would like to start handing off chapters for review soon. I think starting with chapters 4 or 5 would be good, but I want to first fix some things and expand it a little before this. I will send an email tomorrow when I'm happier with them.
+
+I attempted to make progress with SideKick however the flat structure of the document was proving challenging. Jacques encouraged me to continue going and see how much progress I could make.
+
+I've signed up for the Honours Project Day, so I will briefly prepare for that in the coming days.
+
+Finally, I still would like some feedback on the interview script before I contact the participants. I will send a separate email with this.
+
+In terms of next steps, it's: redrafting report, sidekick, preparing for interviews
+
 ### 2021.02.28
 
 In the meeting on Friday we first discussed the AFP evaluation paper. I accepted Jacques' changes but I was confused about the large reordering that he suggested. After a discussion we finally realised that the problem was that not all of the results are surfaced as figures in the results section. After, we agreed that they should be shown in full, and all the analysis commentary should be merged. Hopefully, we can all agree it is in a publishable state by this Friday. 
