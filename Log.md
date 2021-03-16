@@ -6,17 +6,17 @@
 
 ### 2021.03.15
 
-On Friday's meeting, I described how I had not made much progress with the AFP due to a coursework, however would like to plan the tasks for next week. We then discussed the state of the survey and who would be good participants. After we created a list of five people, I committed to emailing them for their availability on Monday, with hopes to perform the evaluation before the next meeting. 
+In Friday's meeting, I described how I had not made much progress with the AFP due to a coursework, however I would like to plan the tasks for next week. We then discussed the state of the survey and who would be good participants. After we created a list of five people, I committed to emailing them for their availability on Monday, with hopes to perform the evaluation before the next meeting. 
 
 James made some progress with formatting the evaluation paper, and Jacques said he would fix it over the weekend. 
 
-I presented my project at the honours project day on the previous Wednesday and it was very successful. Spoke to lots of people and answered some pretty in depth questions. In paticular, Shay Cohen queried about what metadata we stored about the theorems and whether we could give him a copy. This is obviously possible, but Jacques suggested creating a proper release of the dataset with descriptions etc. This would give us another contribution for my report, with a DOI number, and the data could potentially be useful outside of my project.
+I presented my project at the honours project day on the previous Wednesday and it was very successful. I spoke to lots of people and answered some pretty in depth questions. In particular, Shay Cohen queried about what metadata we stored about the theorems and whether we could give him a copy. This is obviously possible, but Jacques suggested creating a proper release of the dataset with descriptions etc. This would give us another contribution for my report, with a DOI number, and the data could potentially be useful outside of my project.
 
 Jacques also noted that I should include my honours project day poster in the appendices of my report.
 
 Jacques requested that I write up some documentation so that he can build the website independently and check that it works. I should hopefully be able to prepare this before the next meeting. 
 
-I mentioned that see the theory browser as in a bit of a beta stage right now as I would like for the lemmas to be collapsable. This is easy to implement naively, however I would like to do it properly so that it is accessible and nice.
+I mentioned that see the theory browser as in a bit of a beta stage right now as I would like for the lemmas to be collapsible. This is easy to implement naively, however I would like to do it properly so that it is accessible and nice.
 
 Finally, Jacques asked about me doing the MInf and I'm pretty sure that I will do it as there are enough courses for me to do. I have yet to confirm it, but I don't think there's anything preventing me. Jacques also asked about my summer plans and I replied that I do not have any. Jacques mentioned that there may be money for me to work on this over the summer, however he can make no promises. I would greatly appreciate this work if this money is available.
 
