@@ -4,6 +4,16 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.03.20
+
+On Friday we had a short meeting after the AIML Lab meeting instead of the usual hour long call. We first spoke about the interviews which were successful and I got all the feedback I required from them. Jacques encouraged me to follow up on Mark and interview him as well.
+
+Additionally, this week I created the AFP metadata release and I am now just waiting for feedback from Jacques and James. There is no rush for this or the evaluation report, and will be seen to in the coming weeks. 
+
+Finally, I wrote up instructions for running the AFP locally in the README. 
+
+In terms of next steps, I am now going to focus on writing up my report as all the main tasks are completed. I have also finished the large coursework I was worried about, so I have more time to write. Jacques suggested I use a traffic light system to communicate the state of each section and I will definitely use this. 
+
 ### 2021.03.15
 
 In Friday's meeting, I described how I had not made much progress with the AFP due to a coursework, however I would like to plan the tasks for next week. We then discussed the state of the survey and who would be good participants. After we created a list of five people, I committed to emailing them for their availability on Monday, with hopes to perform the evaluation before the next meeting. 
