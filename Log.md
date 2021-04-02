@@ -4,6 +4,12 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.04.02 
+
+On Thursday we mainly spoke about the status of my report which is due soon. Jacques gave me general feedback as well as notes on smaller details. In paticular, the background chapter needs a lot of work as it is the foundations of the rest of the work and currently there is a lot of irrelevant information. We decided that I will have a decent draft done by Monday/Tuesday and a final draft due by Thursdays which Jacques and James will give final feedback on, on Friday before submission on Monday.
+
+Finally, we discussed the changes that Jacques made to the evaluation paper. We are all happy with the paper and will all do one final review before submission soon.
+
 ### 2021.03.20
 
 On Friday we had a short meeting after the AIML Lab meeting instead of the usual hour long call. We first spoke about the interviews which were successful and I got all the feedback I required from them. Jacques encouraged me to follow up on Mark and interview him as well.
