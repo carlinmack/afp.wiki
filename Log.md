@@ -4,6 +4,21 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.04.16
+
+In the meeting we discussed the next steps of the project. We first reflected on the submission, before moving on to the data release. Jacques was happy with the README that I created for it, and I will create a release on Zenodo soon of the current state of the AFP. After I do this, I will email Jacques and James and draft an email to Shay Cohen
+
+I then quickly updated them on the changes I made to the AFP post release. I have improved the autocomplete by using the browsers default autocomplete UI <datalist>, rather than a custom <div> implementation. This reduces the amount of custom code and increases reliability plus some nice features like using the users colour mode. I also changed the download links to be buttons on the download page as this makes it a bit clearer. I am keeping a note (summer.txt in the repository) of the changes I am making over summer so that they aren't forgotten by the time the project is revived next academic year.
+
+Next we discussed the strategy with Fabian and releasing the redesigned AFP to the broader community. We decided that we will draft two emails, for Fabian and the mailing list, to be sent mid next week. Before this, Jacques wants to change the domain to a custom domain (afp.theoremproving.com) and add some information to the site about how this is a reimagining and nonthreatening.
+
+Jacques also mentioned that the redesigned AFP code should be publicly released under an appropriate license after the board of examiners meet in June. Before this release, the code should be commented and a README should be created explaining the project.
+
+At the end of the month there will be a meeting with my marker to discuss the project. We will meet before it to talk about preparation.
+
+Finally, Jacques requested that I send the ArXiv paper to the AIML mailing list for anyone who is interested. 
+
+
 ### 2021.04.02 
 
 On Thursday we mainly spoke about the status of my report which is due soon. Jacques gave me general feedback as well as notes on smaller details. In paticular, the background chapter needs a lot of work as it is the foundations of the rest of the work and currently there is a lot of irrelevant information. We decided that I will have a decent draft done by Monday/Tuesday and a final draft due by Thursdays which Jacques and James will give final feedback on, on Friday before submission on Monday.
