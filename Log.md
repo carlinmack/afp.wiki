@@ -4,6 +4,15 @@
 ### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
 ### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
 
+### 2021.04.21 
+
+In our meeting on Wednesday, we discussed the email that will be sent to the AFP mailing list. Jacques gave a list of advice for both emails, and I will draft emails with respect to his and James's changes. 
+
+Additionally, I updated them on the new changes I have made to the AFP. These were: adding the banner and updating the about section. James requested that I further distinguished the meta about section by adding a border around it, which I complied with.
+
+Finally, Jacques suggested I prepare for the marking meeting by asking if I should give a demo. If so, I should prepare and script it, ensuring to demo it side by side with the current AFP. Additionally, I should recap the instructions and get in touch if I have any questions.
+
+
 ### 2021.04.16
 
 In the meeting we discussed the next steps of the project. We first reflected on the submission, before moving on to the data release. Jacques was happy with the README that I created for it, and I will create a release on Zenodo soon of the current state of the AFP. After I do this, I will email Jacques and James and draft an email to Shay Cohen
