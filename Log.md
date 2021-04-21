@@ -1,8 +1,6 @@
 ## Entries are in reverse chronological order
 
-### [Week 1](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
-### [Week 2](https://github.com/carlinmack/afp/wiki/Log#20200924)
-### [Week 3](https://github.com/carlinmack/afp/wiki/Log#20201009)
+### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
 ### 2021.04.21 
 
