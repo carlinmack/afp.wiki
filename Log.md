@@ -2,6 +2,95 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.09.30 - Overview of options for "talk pages"
+
+Disqus is the most popular option currently, however there are concerns around privacy (https://supunkavinda.blog/disqus).
+
+You can find links to the options below in this user contributed list in the Hugo documentation  (https://gohugo.io/content-management/comments/#comments-alternatives):
+
+Non-JS:
+* **Staticman** - open source and self-hosting available - Comments are made by creating a comment file (https://github.com/eduardoboucas/buildtimes/tree/0bdd9d3cc499bdb0e3182046fae80ce034e7169f/comments) which is then included in the website by regenerating the site. We should carefully consider this model before pursuing this. As it's using Hugo, people can include markdown.
+
+Javascript:
+* **Talkyard** - paid or self-hosting available - Looks nice, commentors need to provide a social media account or register
+* **Isso** - free and open source - uses a SQLite Database. Has upvotes and downvotes (unnecessary for us) and it only threads one comment deep.
+* **Remark42** - self hosted - seems promising, people can enter an email or comment anonymously. Uses Docker.
+
+Javascript, unsuitable for us:
+* Utterances - free - Uses github issues to store content? Cool proof of concept, but not appropriate for the AFP
+* IntenseDebate - Not suitable, made for wordpress
+* Graph Comment - paid - seems too fancy for our needs
+* Muut - paid - website doesn't showcase features
+* Commento - paid - however looks nice for a future project that requires it
+* Hyvor Talk - paid
+* Valine - cannot self-host
+* Schnack - demo doesn't work
+* Cusdis - too simple
+* Mouthful - also too simple
+
+Of the four at the top, it is hard to find a clear winner. In summary:
+
+|                                           | Staticman | Talkyard | Isso | Remark42 |
+|-------------------------------------------|-----------|----------|------|----------|
+| self-hosted                               | 1         | 1        | 1    | 1        |
+| Markdown                                  | 1         | 1        | 1    | 1        |
+| Threading > 2 levels deep                 | 0*        | 1        | 0    | 1        |
+| anonymous/email only to comment           | 1         | 0        | 1    | 1        |
+| Comment using an AFP account              | 1         | 0        | 1    | 0        |
+| email notifications for replies           | 1         | 1        | 1    | 1        |
+| Fast loading of comments (no JS)          | 1         | 0        | 0    | 0        |
+| Not-regenerating the site on each comment | 0         | 1        | 1    | 1        |
+
+
+Isso is a strong contender, but is just a bit too simple in terms of presentation (can only thread one level deep). Talkyard is good, however commenters have to link a social media or sign up with Talkyard to comment. Staticman is interesting as it incorporates the comments into the static site. However having to wait for the website to regenerate to see your comment is a bit unfortunate. I don't think there will be enough traffic that it would be a problem, but it's something to think about. 
+
+However, if we're planning on have people create accounts on the AFP, and then be able to comment with that account, I think only Isso and Staticman would be able to do that? Personally, I think that having people use their email is good enough, but there is a tradeoff.
+
+### 2021.09.29 - Meeting with Fabian
+
+First, I present a summarisation of what was promised in the first part of the MInf paper:
+ - Design Improvements: this primarily concerns mobile design and dark mode, but also improving the topics page
+ - Web Feeds: RSS (and Atom) feeds could be introduced for most pages, allowing authors to get notified when someone uses their theorem or to allow people to subscribe to a topic.
+ - Accessibility: An accessibility audit should be performed, and issues fixed.
+ - Functional Improvements: Code browsing and search were areas specified where improvements could be made.
+ - Improving Entry Maintenance: This would add the ability to edit the metadata of an entry using a browser.
+ 
+Second, I would like to introduce a potential part of the project that I discussed with James at the celebration we had last week.
+
+During summer, I did some work on a Wikipedia-adjacent project called Scholia. This project is similar to Google Scholar, but uses Wikidata as its source of information. (Wikidata is a free and open knowledge base project, as Wikipedia is a free and open encyclopaedia) For example, here is the Scholia page for Jacques https://scholia.toolforge.org/author/Q102254467
+
+I propose that a part of this project could be investigating the integration of the Archive of Formal Proofs with Wikidata. This would not replace the AFP, but surface it to a wider audience. One benefit of this, would be allowing for the collection of all implementations of the same proofs in one place. I know there are other projects that are trying to do this, however there is something which I don't think they can compete with. As Wikidata is a knowledge graph, it can be queried with SPARQL allowing us to see gaps in the coverage of proofs and also the relative coverage of different proof languages. Another benefit of this would be able to add links to relevant Wikipedia articles, the same proofs in other languages etc. to AFP entries.
+
+The work of this sub-project can be split into finding the correct way to integrate the AFP and importing the information. I think this would make for a good chapter and I think this outreach would dovetail nicely with the "social" theme of this part of the project.
+
+In terms of caveats, it is unclear what the correct way is now, and therefore it is difficult to estimate the amount of effort involved. It could be relatively simple, or very complex, however I think it is a worthy investigation.
+
+### 2021.09.26
+
+In our short meeting on Friday, we spoke about the future directions of the project. Jacques highlighted going down a social avenue, introducing comments and conversation about entries. I suggested that this sounded similar to the lean github-repo-per-entry model and Wikipedia talk pages. After some discussion, we felt that a talk page model was most appropriate as it provided a separation between canonical entry content, and user generated discussion. We thought about how it would be nice to be able to suggest lemmas, however settled on talk pages being enough for this purpose.
+
+Jacques also highlighted increasing the engagement with the AFP using user profiles and statistics about viewing and use of authored entries.
+
+We also discussed the completion of work from last year, like the theory pages, mobile design, and other small details. Jacques stressed that these must stand alone to be featured in the report, but can be done regardless.
+
+*Summarisation of what was promised in the first part of the MInf paper:*
+
+ - Design Improvements: this primarily concerns mobile design and dark mode, but also improving the topics page
+ - Web Feeds: RSS (and Atom) feeds could be introduced for most pages, allowing authors to get notified when someone uses their theorem or to allow people to subscribe to a topic.
+ - Accessibility: An accessibility audit should be performed, and issues fixed.
+ - Functional Improvements: Code browsing and search were areas specified where improvements could be made.
+ - Improving Entry Maintenance: This would add the ability to edit the metadata of an entry using a browser.
+ 
+*Potential part of the project.* I discussed this with James at the celebration we had last week.
+
+During summer, I did some work on a Wikipedia-adjacent project called Scholia. This project is similar to Google Scholar, but uses Wikidata as its source of information. (Wikidata is a free and open knowledge base project, as Wikipedia is a free and open encyclopaedia) For example, here is the Scholia page for Jacques https://scholia.toolforge.org/author/Q102254467
+
+I propose that a part of this project could be investigating the integration of the Archive of Formal Proofs with Wikidata. This would not replace the AFP, but surface it to a wider audience. One benefit of this, would be allowing for the collection of all implementations of the same proofs in one place. I know there are other projects that are trying to do this, however there is something which I don't think they can compete with. As Wikidata is a knowledge graph, it can be queried with SPARQL allowing us to see gaps in the coverage of proofs and also the relative coverage of different proof languages. Another benefit of this would be able to add links to relevant Wikipedia articles, the same proofs in other languages etc. to AFP entries.
+
+The work of this sub-project can be split into finding the correct way to integrate the AFP and importing the information. I think this would make for a good chapter and I think this outreach would dovetail nicely with the "social" theme of this part of the project.
+
+In terms of caveats, it is unclear what the correct way is now, and therefore it is difficult to estimate the amount of effort involved. It could be relatively simple, or very complex, however I think it is a worthy investigation.
+
 ### 2021.04.21 
 
 In our meeting on Wednesday, we discussed the email that will be sent to the AFP mailing list. Jacques gave a list of advice for both emails, and I will draft emails with respect to his and James's changes. 
