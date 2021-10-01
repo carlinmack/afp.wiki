@@ -2,6 +2,13 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.10.01
+I started the meeting by recapping the meeting with Fabian to Jacques. Next, I introduced Jacques to the investigation I did about commenting solutions. There are four main options, and we went through them. Staticman is disqualified as it relies on interfacing with git which is incompatible with the upstream AFP project. Both Talkyard and Remark42 are good options, however they would not interface well with the broader idea of AFP accounts. Therefore, Isso seems the most compatible option.
+
+Jacques mentioned that it would be good to storyboard the flow of signing into the AFP etc, to figure out how the AFP account idea would work.
+
+Finally, we briefly discussed how authorisation would be performed. In my research, most people rely on Netlify to provide this, however this would be incompatible with the AFP. James brought up that someone he knows has good experience with NoSQL/GraphQL databases and this might be a good area to investigate. Jacques warned against hand-rolling this as it could become the entire project worth of work.
+
 ### 2021.09.30 - Overview of options for "talk pages"
 
 Disqus is the most popular option currently, however there are concerns around privacy (https://supunkavinda.blog/disqus).
