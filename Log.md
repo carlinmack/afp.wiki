@@ -2,6 +2,14 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.10.08 
+
+I started the meeting by explaining the difficulties I had in getting a web server running on my raspberry pi. This was unfortunate, and I had to continue researching my options without being able to experiment. I ended up going down the route of Apache modules, the PHP SQLite extension and how that could be integrated with Hugo. There are two options for serving dynamic content with Hugo in this way. The first is to have an intermediate step which creates the data necessary for Hugo to generate the User account pages statically. These would only be served to a user if they were authenticated and authorised. The other option is to generate PHP pages with Hugo, and have PHP interface with the database.
+
+James asked if I had looked into GraphQL, which I had but I wasn't sure how it fit at the moment. He explained that GraphQL would serve as the middleman between the client and the database, and so we could have JS do the work of PHP. This is much more attractive to implement, and would reduce the amount of new technology to introduce to the AFP tech stack. James mentioned that Neptune is one service which is available but will investigate alternatives.
+
+In terms of work in the coming week, I will storyboard the "user journey" of authentication, making comments, etc. Additionally, I will set up a local webserver and SQLite, and see how it goes. If it is successful, it will be a strong indicator that this is the foundation for the rest of this part of the project. Finally, Jacques requested that I prepare some functional and non-functional requirements, and I will aim to do this for next week.
+
 ### 2021.10.01
 I started the meeting by recapping the meeting with Fabian to Jacques. Next, I introduced Jacques to the investigation I did about commenting solutions. There are four main options, and we went through them. Staticman is disqualified as it relies on interfacing with git which is incompatible with the upstream AFP project. Both Talkyard and Remark42 are good options, however they would not interface well with the broader idea of AFP accounts. Therefore, Isso seems the most compatible option.
 
