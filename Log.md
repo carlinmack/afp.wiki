@@ -2,6 +2,16 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.10.16
+
+In our meeting on Friday, I demonstrated the system I had created over the previous week. Client requests are routed by Apache to a Node server, which uses Express to handle GraphQL requests. The request allows for CRUD actions on the SQLite database. Next, I will make this example applicable to our use case.
+
+We then looked into what we should be doing in terms of the timeline set out by Barbara Webb. We completed the form that ensures we are on the same page. The next required piece of work is to create a draft background chapter, due next week. I will therefore prepare this for our next meeting.
+
+I still need to create prototypes of the user flow of authentication. We then had a conversation about authorisation (what pages should be accessible by which people). James mentioned that GraphQL would allow us to query the more complex user group relationships. 
+
+Finally, we discussed whether this time still works, and moved the meeting to Friday at 11:15am for the foreseeable.
+
 ### 2021.10.08 
 
 I started the meeting by explaining the difficulties I had in getting a web server running on my raspberry pi. This was unfortunate, and I had to continue researching my options without being able to experiment. I ended up going down the route of Apache modules, the PHP SQLite extension and how that could be integrated with Hugo. There are two options for serving dynamic content with Hugo in this way. The first is to have an intermediate step which creates the data necessary for Hugo to generate the User account pages statically. These would only be served to a user if they were authenticated and authorised. The other option is to generate PHP pages with Hugo, and have PHP interface with the database.
