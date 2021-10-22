@@ -2,6 +2,16 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.10.23
+
+In our meeting on Friday, I first discussed the difficulty I had in starting writing. This was due to the lack of clarity of how the Part 2 of the MInf report should be structured. I therefore looked through the outstanding part 2 reports from previous years, and found different approaches. I ended up deciding on a short summary of part one in the introduction, and then leading into laying out the motivation, objective, etc of second part.
+
+During the week I also created some functional and non-functional requirements. I questioned the scope of the project — for example, should we include submission or tracking changes to an entry? Jacques was onboard with all proposed ideas, however warned about increasing the breadth of the project as the workload can become too much. He encouraged fulfilling all the requirements of any subsection of the requirements as possible, as it is important that features are fully functional.
+
+I then introduced my development progress for the week. I partially implemented authentication using passport.js. This is a popular library that servers as middleware for node applications. It interfaces with the local SQLite database, and the salting and hashing of user details is provided. Unfortunately, I'm having problems with persisting user log ins, and I think it is a cookie problem.
+
+Finally, Jacques again prompted for the user flow diagrams and I will get these done this week, as well as providing a very rough first draft of my introduction and background chapter.
+
 ### 2021.10.16
 
 In our meeting on Friday, I demonstrated the system I had created over the previous week. Client requests are routed by Apache to a Node server, which uses Express to handle GraphQL requests. The request allows for CRUD actions on the SQLite database. Next, I will make this example applicable to our use case.
