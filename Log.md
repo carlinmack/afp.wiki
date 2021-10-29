@@ -2,6 +2,16 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.10.29
+
+In my meeting with James today, I first introduced the wireframes I created over the week. They outline some of the pages I want to introduce, but I haven't got around to showing email verification, commenting. These will be iterated upon and improved soon.
+
+We briefly went over the first couple pages of my report that I had written. 3 of the 4 theorem provers that I'm covering in the background used Zulip, and I introduced it to James. It is a Slack-like service that is currently used by Isabelle users. I clarified that the new discussion pages are serving the functionality of GitHub Issues that other projects have, rather than trying to replace the Zulip.
+
+Next, I demonstrated that I fixed authentication and logging out this week. In terms of future implementation work, I will begin tentatively implementing some of the features from the Figma I shared previously. This is more to make the prototype easier to use, rather than to fix the design in place.
+
+Finally, we discussed why node and express were chosen and if there were other options. We looked at an overview of web frameworks to see our options, and decided that they were both appropriate.
+
 ### 2021.10.23
 
 In our meeting on Friday, I first discussed the difficulty I had in starting writing. This was due to the lack of clarity of how the Part 2 of the MInf report should be structured. I therefore looked through the outstanding part 2 reports from previous years, and found different approaches. I ended up deciding on a short summary of part one in the introduction, and then leading into laying out the motivation, objective, etc of second part.
