@@ -2,6 +2,18 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.11.06
+
+In the meeting on Friday, I started by recapping the previous meeting and the progress update I made on Wednesday. In the meeting we had discussed that it is important to keep a limited number of languages. Therefore, it was unfortunate discovering the commenting server I previously landed upon is implemented with Python. There seems to be only one Node+SQLite commenting server: Shnack.js. Unfortunately it does not support Markdown, which is one of the most basic features and would be needed for our implementation. I then re-evaluated whether Hugo comments are a viable path to investigate. It turns out that you can only re-render a small part of your website at a time using an environment. This means that it would be quite performant to re-render the comments pages when someone comments. I presented these two options: introducing a Python server and implementing a commenting server, and we decided that it would be best to go with the former. This week I will start this integration.
+
+I then introduced the wireframes I created over the past two weeks. They still need iteration, and consideration. While we were looking at these, Jacques raised the possibility of starring entries and receiving notifications for replies and updates. I think these are all great ideas and would immensely improve the AFP, however one step at a time :)
+
+From these wireframes I started implemented some of the pages including the settings/edit page. As I demonstrated, a downside of having Apache serve Hugo and JS fetch the dynamic content, is the brief flashing as data is loaded. This is unfortunately unavoidable as long as we are keeping Apache at the top of our web server. James suggested that we could have a solution which serves the static content as normal but renders the dynamic content. This would be interesting and nicer for the user, however I think we are constrained to keeping Apache.
+
+In other news, I had a little diversion to try swap RAKE for YAKE due to a larger project that opted for it. They perform similarly, but it is difficult to tell which one produces better keywords. As such it is not worth swapping out, as the change would have to be justified in the report. Also, development on the MInf features will now live on the `minf` branch, and the Fabian development will live on the `main` branch like before.
+
+I have also continued writing, and Jacques is happy to wait awhile longer before having a look and giving feedback on the process.
+
 ### 2021.10.29
 
 In my meeting with James today, I first introduced the wireframes I created over the week. They outline some of the pages I want to introduce, but I haven't got around to showing email verification, commenting. These will be iterated upon and improved soon.
