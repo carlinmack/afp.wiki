@@ -4,17 +4,11 @@
 
 ### 2021.11.10
 
-If you have the time to read this, this is the update.
-
 This week I worked on Isso integration. I set it up and got it working with the database on one page of the AFP. 
-
-
 
 Next, I worked on adding a discussion for all the entries in the AFP. I intended to add a separate subpage (i.e., /entries/real-power/discuss) however Hugo doesn't really allow subpage creation like this: I would need to make Markdown files for all the entries. This is easy programmatically, but a bit redundant given the content of the page is the same. Considering this, I realised that this pattern (separate discussion page) is pretty unique to Wikipedia, and users might not expect to find the discussion on an additional page. As such, I added the discussion under the entire article, and added a separating divider to show that it is not a part of the entry. 
 
-
 One thing that then needed to be considered is article length. If there are many theories, the discussion would be far down the page. As such I added a "Show all theories" button so that the page length isn't excessively long.
-
 
 Next steps here are to have Isso integrate with the account system. When a user isn't logged in, they shouldn't be able to comment and they should be prompted to sign in. If a user is logged in, the name/email fields should be removed and Isso should use the account details to post the comment. Additionally, I think I'll remove the number of comments thing and add a "Discussion" header.
 
