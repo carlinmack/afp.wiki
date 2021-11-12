@@ -2,6 +2,19 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.11.12
+
+In our meeting on Thursday, I demonstrated the comments that I added to the site this week. As in the previous update, there is a discussion section on each entry where users can add comments using Markdown syntax. I briefly explained why I made the choices that I did, and Jacques suggested that I add support for Latex, as this will potentially be used by people commenting. 
+
+We then had a discussion about moderation, and who should be able to remove bad comments. We imagined there could perhaps be a moderator or maintainer role that would be able to remove unhelpful comments, as well as the author/s of the entry.
+
+I then brought up notifications, and that I've decided that it would be wise if only people who signed up for the AFP received notifications about comments. This is because 1. they would be confused about receiving such emails 2. they would have no way to opt out of being notified.
+
+In terms of future work, this week I will add email to the user account system and replace the input of name and email with an authenticated system using the users signed in details. I will also aim to ensure that the API won't be able to receive un-authenticated requests. 
+
+Jacques suggested I create a Gantt chart to outline how I expect to spend the remaining time. Also I have been invited to present, so I will prepare a presentation for Friday, December 3rd
+
+
 ### 2021.11.10
 
 This week I worked on Isso integration. I set it up and got it working with the database on one page of the AFP. 
