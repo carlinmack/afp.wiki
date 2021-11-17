@@ -2,6 +2,28 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.11.17
+
+The meeting on Tuesday was mostly Fabian updating me on the status of his integration and asking a couple questions about my implementation.
+
+While Fabian's integration is faithful to my project, there are some key differences. In no particular order, I will list the changes that have been made:
+
+* The AFP tooling is an Isabelle/scala component and eventually all Python will be replaced with Scala
+* For now the python scripts have been moved beside the other Python sitegen files
+* There is now an author metadata file which maps "authorID": {name: "Full Name", websites: ["url.com",], emails: ["name@a.com"]}. This prevents the problems with authors with the same name, and adds support for multiple homepage URLs and Email addresses. Fabian notes it is quite important for some authors to have different email addresses per entry.
+* The format of the entries is now TOML instead of JSON. In principle, this is due to the lack of comments in JSON and YAML relying too heavily on whitespace. TOML isn't perfect, but it is preferable to the others
+* The build pipeline is now written in Scala https://foss.heptapod.net/isa-afp/afp-devel/-/blob/branch/website-redesign/tools/afp_site_gen.scala and generates a Hugo project which can then be built with Hugo.
+* All of the classes have been given a formal structure so that we can manipulate them https://foss.heptapod.net/isa-afp/afp-devel/-/blob/branch/website-redesign/tools/metadata.scala
+* It is Isabelle philosophy to only keep source in the repository and leave out all the generated artefacts, and so the generated entries aren't checked in
+* Instead of requiring the AFP "browse theories" html to be generated at build, Fabian is instead wanting the theories interface to start collapsed and then the user can dynamically load the theories with JS. This makes the build fast and the website fast for the user. There is not yet an implementation of this dynamic HTML loading.
+
+What follows is a description of the questions Fabian had:
+* I did not check the RAKE keyword extraction code to the library, and so no one else could generate the keywords. This was because I was using a non-official fork of a RAKE implementation (that granted, did have 100s of stars on GitHub). Fabian tried out rake-nltk and would like for me to try if this is a worthy replacement.
+* In terms of Hugo, Fabian is less confident and would like my help with this. I am happy to supply this help, but it raised some complications about how we can collaborate given Git vs Mercurial. Unfortunately, Heptapods or Mercurial (unsure which) doesn't support forking so it is not possible for me to make merge requests against his branch. We had quite an extensive conversation here, and in the end we decided that the Hugo files would be extracted to a sub git repository and we would collaborate on that. We could then integrate the changes ourselves: me, using the git sub-repo and Fabian committing the changes into Mercurial.
+    * As such, I'll be contributing the part one advancements (mobile, etc) to Fabian's repository for now. Eventually, I will change the format of the part one repository to use the new format so I can integrate it into the live website, but I have a little too much on my plate at the moment.
+
+At the end of the meeting, I introduced the types of features we are thinking of. We decided though that the two parts of the project are completely separate, and only after the end of Part 2 will I announce it and it will be evaluated by the AFP team.
+
 ### 2021.11.12
 
 In our meeting on Thursday, I demonstrated the comments that I added to the site this week. As in the previous update, there is a discussion section on each entry where users can add comments using Markdown syntax. I briefly explained why I made the choices that I did, and Jacques suggested that I add support for Latex, as this will potentially be used by people commenting. 
