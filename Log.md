@@ -2,7 +2,7 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
-### 2021.11.17
+### 2021.11.17 Meeting with Fabian
 
 The meeting on Tuesday was mostly Fabian updating me on the status of his integration and asking a couple questions about my implementation.
 
