@@ -2,6 +2,15 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2021.11.23
+
+In our meeting on Friday, I recapped our meeting with Fabian. The main outcome of this meeting is that it is clear to both sides of this that the two projects are split, and I will provide some work on the first part stuff that Fabian can't do himself. Fabian does seem interested in the features that we are implementing, but it depends on the implementation and what would be introduced with them.
+
+I then introduced the work that I had done this week, but realised that I did not fully implement the authoring comment feature before the meeting. I have however disabled commenting for users who are not logged in. At this point, Jacques mentioned it would be nice to store the strings in the interface in one place to make multilingual support easier. This is a feature that is well integrated into Hugo, but this is not a priority for this project. Finally, I detailed how I am accounting for users that have JavaScript disabled, confirming that I am accounting for graceful degradation. 
+
+We then looked at the Gantt chart and discussed my priorities for the next few weeks. We agreed that I will look into statistics, user profiles and notifications over the next three weeks (until the end of term). At that point we will re-assess where we are, and consider priorities over Christmas.
+
+
 ### 2021.11.17 Meeting with Fabian
 
 The meeting on Tuesday was mostly Fabian updating me on the status of his integration and asking a couple questions about my implementation.
