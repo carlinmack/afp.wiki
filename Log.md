@@ -2,6 +2,30 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.01.21
+
+Over the break I:
+
+* Previously users could view their own profile and author pages, but they could not view other profiles which made them a little pointless. This took some consideration, and I've now added the ability to view other profiles. The most natural option would be to have profiles be on the /author/ URL, however for each page that is displayed there must be a corresponding markdown file. First, this means that I would need to add support for the CRUD actions on the markdown files which would be quite complex. Second, the site would need to be regenerated for the pages to be visible. Finally, these would need to be checked into git/mercurial which adds further complexity. As such, user profiles are instead viewed at the /account?user=carlinmack URL. This allows for the Javascript code to use the query string to query the database and render the page. This is now linked to from comments that users make.
+
+* Due to the previous, I've added usernames as a compulsory field for profiles. I thought I could get away with just using emails and names, however neither of these are suitable for placing in a URL.
+
+* I've added notifications which can be marked as read and feature relative dates. I spent some time investigating relative dates frameworks before simply implementing it myself. I still need to implement the ability to link the comments system into the notifications. Also, I'm thinking that I could create an admin role that would be able to create announcements using the notification system, however I need to consider how this would work.
+
+* I've added affiliation, description, website and a profile picture to the user profiles. Uploading files for profile pictures requires some thought as you are accepting user files. I want to add checks on the magic bits of the file so that we are only accepting pictures, however there's a complication and I think I should change from CommonJS to ESM. In short, ESM node packages are not compatible with CJS ones, but CJS are compatible with ESM. Additionally, there is a choice to be made about storing the files in the database or on the web server. It is better to store files of the size I am on the server https://www.sqlite.org/intern-v-extern-blob.html so they are.
+
+* I've also added an /account/create/ route to set these parts of the profile more naturally.
+
+* I've added the ability to add a ?next= parameter to a URL to forward the user to another page. This is used with logging in, so that you can be redirected to the entry you wanted to comment on for example.
+
+* I've added (more) client-side and server-side validation for forms.
+
+* I've added success and warning messages to provide user feedback. These are set in cookies sent by the web server and are displayed on the redirected page with Javascript. These provide a lot of benefit as they notify users why they were redirected, how their form input is incorrect and what fields were updated if they were successful. Also a warning message is displayed when Javascript is disabled and the user is accessing a page without it (such as the comments, log in pages).
+
+* I've added a 404 route. This is not set on the current AFP.
+
+* I've added the log out button
+
 ### 2021.11.23
 
 In our meeting on Friday, I recapped our meeting with Fabian. The main outcome of this meeting is that it is clear to both sides of this that the two projects are split, and I will provide some work on the first part stuff that Fabian can't do himself. Fabian does seem interested in the features that we are implementing, but it depends on the implementation and what would be introduced with them.
