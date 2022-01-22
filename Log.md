@@ -2,6 +2,18 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.01.22
+
+In the meeting on Friday, I started by introducing the work I did over the winter break. I described how previously you could only view your account, but now I have added the ability to view accounts when not logged in. Additionally, I have added notifications, error messages and improved information on user profiles. It turns out that a lot of implementation work is on unglamourous things such as form handling, ensuring that input is sanitised etc. Jacques commented that while this is necessary, it is important to have enough flashy features that I can talk about in my report.
+
+We then had a conversation about the sign up page, which asks for a username, email, and password. We want this to be as simple as possible so that signing up is as easy as possible. The unfortunate thing is that with this set up I can't mandate that people set a username on a separate page or later. Additionally, if they do not set a username then that would break the system as you couldn't access their profile. We discussed instead having a unique ID per user that is set on the server side or describing what this string is for. This conversation highlights the need for noting down these decisions so that they can be justified later.
+
+This led into a conversation about the evaluation section in the report, specifically reflecting on the difficulties of this approach. Jacques thought that this was a good idea and could be a section in the implementation or in the evaluation, or even a chapter if there is enough detail.
+
+In terms of next steps, there are a bunch of details that need to be added to complete the features I've started, such as being able to create notifications. Also, I need to add the ability for author profiles and for claiming entries. This will also require email verification. I will need to consider what I can add in terms of flashier features. Finally, outside of implementation I need to prepare a presentation and design an appropriate evaluation for February.
+
+Finally, we discussed meeting with Fabian and we decided to meet on Thursday 12:15pm and to get a rough agenda before the meeting so that we can have a productive meeting. At this point I mentioned that Fabian probably wants me to do the mobile design, which I think could tie into my current project as it is completely new for this project. Jacques was persuaded but emphasised that I need to approach it carefully in my report.
+
 ### 2022.01.21
 
 Over the break I:
