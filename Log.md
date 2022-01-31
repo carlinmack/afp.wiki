@@ -2,6 +2,24 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.01.31
+In my meeting with Fabian today he first showed me how to allow local development by turning off CORS. This is only needed for development, as in production it will all be on the same origin. He then showed me how the theory browser works in more detail. We then discussed how the sidekick could be improved, particularly in avoiding breaking identifiers over several lines. I volunteered to do this as I have an idea for this and I'm more experienced with styling than Fabian.
+
+We then looked at other outstanding work on the AFP which is mainly setting up the devel.isa-afp.org functionality. I highlighted that it would be nice to make updating the Isabelle version nicer as it occasionally needs to be updated.
+
+I had thought that Fabian had implemented a dark mode on the AFP, but it was just a browser extension that flipped the colours. Fabian felt that a dark mode would be nice but not that important for the site.
+
+Finally, Fabian has spoken with Gerwin and he was happy with the work and that generally the people of the AFP think it is modern and a great improvement :)
+
+### 2022.01.27
+In our meeting with Fabian, he started by introducing us to the changes he has made since our last meeting. Primarily he has worked on the new theory browser which allows users to dynamically load theories of interest, rather than all at once. The sidekick panel has also been expanded allow users to browse by facts, constants, lemmas, etc. Additionally, scrolling in the main window also scrolls the sidekick panel so that it stays relevant. Finally, he has moved away from the relatedEntries.py approach and is instead using the Hugo related content feature.
+
+Fabian then asked how the mobile view was going and I told him that I had implemented most of it and checked it into his repository the day previous. I directed people to visit afp.theoremproving.org where they could use the Responsive Design Mode to view the design. I noted that this would have to be slightly changed to work with the new theories browser, and Fabian commented that it might need to be rethought on mobile — perhaps only showing one theorem at a time.
+
+Jacques then asked about timeline and Fabian suggested perhaps a couple months before it is ready. First he must present it to the stakeholders in the AFP and get their feedback first.
+
+At the end of the meeting Fabian and I agreed to meet at 1300 CET or 1200 GMT on Monday to discuss the technical details of future work.
+
 ### 2022.01.22
 
 In the meeting on Friday, I started by introducing the work I did over the winter break. I described how previously you could only view your account, but now I have added the ability to view accounts when not logged in. Additionally, I have added notifications, error messages and improved information on user profiles. It turns out that a lot of implementation work is on unglamourous things such as form handling, ensuring that input is sanitised etc. Jacques commented that while this is necessary, it is important to have enough flashy features that I can talk about in my report.
