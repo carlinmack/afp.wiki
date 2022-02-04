@@ -2,6 +2,14 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.02.04
+
+In the meeting today with James, I started by demonstrating the behaviour of the new graphs on author pages to show views and downloads. As described in the previous update, they only show when there are three or more entries, and the labels are dropped when there are more than eight. This is so that the graphs can be displayed in a small amount of space. I'm continuing to use the same library as used for the current statistics page as it is still appropriate for the use case. As this is not sensitive information, the graphs are visible to all.
+
+I then spoke about the Kano Analysis technique I learned about. Basically, this is a nice way to define priorities and would've been useful to think about at the start of the project. In this project I think it will be mostly useful for the write up.
+
+In terms of next steps, I'm going to design the evaluation and again start writing. In terms of the evaluation, I'm thinking of doing something very similar to last year with more emphasis on the open-ended questions. This will make the two projects comparable, but also give more insight as this part is not just a simple redesign. I intend to run this evaluation early March as this will be after the strike action. In designing the evaluation, I will also scope out the final things which I will implement in the coming weeks.
+
 ### 2022.01.31
 In my meeting with Fabian today he first showed me how to allow local development by turning off CORS. This is only needed for development, as in production it will all be on the same origin. He then showed me how the theory browser works in more detail. We then discussed how the sidekick could be improved, particularly in avoiding breaking identifiers over several lines. I volunteered to do this as I have an idea for this and I'm more experienced with styling than Fabian.
 
