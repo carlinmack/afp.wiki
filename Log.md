@@ -2,6 +2,16 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.02.13
+
+In the meeting on Friday, I started by talking about designing the new evaluation. As I am basing this evaluation on the previous one, I am going to have them use the new interface. This means that I will either need to host it somewhere or design the evaluation to be done in person. I have emailed the ITO to see if it's possible to host it on DICE, otherwise I will think about the changes I need to make to have it in person. I am planning on running it with the same four individuals as last year, and I will ask them about their availability at the beginning of March.
+
+In terms of writing, there is a new template that we are to use which includes an ethics declaration. I have not familiarised myself with the ethics policy so I'm not sure if we would need to have the evaluation cleared with the ethics board (probably not). I will do this research and report back.
+
+I also thought about some other avenues of user engagement I could go down. While RSS is not popular anymore, it would be a way that people could use to keep up with the AFP. Jacques suggested that I see if I could perhaps create a mailing list on top of RSS and I'll look into how this could work. I also thought about personalisation. This is difficult on an Archive, but perhaps people could pin topics that they are interested in so that they are more visible, and these could be displayed on their profile so others could see research similarities. Finally, I think improving accessibility would allow more people to engage with the AFP, but unfortunately it is overlooked and not very flashy.
+
+Finally, I will do more development for features for the evaluation this week and of course writing.
+
 ### 2022.02.04
 
 In the meeting today with James, I started by demonstrating the behaviour of the new graphs on author pages to show views and downloads. As described in the previous update, they only show when there are three or more entries, and the labels are dropped when there are more than eight. This is so that the graphs can be displayed in a small amount of space. I'm continuing to use the same library as used for the current statistics page as it is still appropriate for the use case. As this is not sensitive information, the graphs are visible to all.
