@@ -2,6 +2,18 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.03.04
+
+In our meeting today, I started by demonstrating the notifications system I re-implemented over flexible learning week. I explained that I am building on top of Isso, and querying its tables. I've also added live updating of the notification indicator and made scaling considerations. Specifically, if you have made a comment on page load it will request if there are any unread comments. Every second after this it will request what the most recent comment id is and if there is a new comment it will request whether there are now any unread notifications.
+
+We then looked at the sign up and account creation pages. Jacques contested the non-obligatory but implied-required fields and James suggested that I add informational messages to explain what is expected. After the evaluation I will add both as I want to keep things static for now.
+
+I then showed Jacques and James that we will be attributed when the AFP is integrated which is great news! :D I will update James and my affiliations.
+
+We then briefly touched on the report and Jacques would like me to start using the traffic light system and change bars when I improve something based upon feedback.
+
+In terms of final implementation work, I have a couple things still to implement like topic pinning and improving the statistics. Jacques suggested I create some dummy data so that screenshots included in the report are more realistic and I will ensure to do this.
+
 ### 2022.02.13
 
 In the meeting on Friday, I started by talking about designing the new evaluation. As I am basing this evaluation on the previous one, I am going to have them use the new interface. This means that I will either need to host it somewhere or design the evaluation to be done in person. I have emailed the ITO to see if it's possible to host it on DICE, otherwise I will think about the changes I need to make to have it in person. I am planning on running it with the same four individuals as last year, and I will ask them about their availability at the beginning of March.
