@@ -2,6 +2,16 @@
 
 ### [Jump to end](https://github.com/carlinmack/afp/wiki/Log#20200915---second-teams-call)
 
+### 2022.03.11
+
+At the beginning of the meeting today I summarised how the evaluations went. Besides from one notable crash, they went well. The feedback was valuable and people felt that the added features were justified and useful. I have so far performed the evaluation with Jake, Imogen and Richard and I will do it with Mark on Monday. I have written up the results from the first three already in the report.
+
+We then spoke about the report, and I've hit 20 pages of text. I'm consistently writing each day, and I've done the traffic light colouring for the headings. Jacques suggested that I get a fairly final draft ready for the 28th, which I should be on track to do.
+
+In terms of implementation, there are a couple things like Topics and Statistics to do, as well as one small thing for Fabian. Once I've done the thing for him, I will ask him if I could get some general AFP statistics for context in my report.
+
+Finally, we spoke about potentially submitting a paper to a conference. I would have time to do this in summer, and we looked at https://cicm-conference.org/2022/ which has an abstract submission in May. Finally, we discussed the project I'll be working on in Summer which is https://scholia.toolforge.org/ Me and James might meet some time to discuss Wiki things like DBPedia and others.
+
 ### 2022.03.04
 
 In our meeting today, I started by demonstrating the notifications system I re-implemented over flexible learning week. I explained that I am building on top of Isso, and querying its tables. I've also added live updating of the notification indicator and made scaling considerations. Specifically, if you have made a comment on page load it will request if there are any unread comments. Every second after this it will request what the most recent comment id is and if there is a new comment it will request whether there are now any unread notifications.
